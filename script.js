@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const referenceImageElements = hiddenImageContainer ? hiddenImageContainer.querySelectorAll('img') : [];
 
     // API Configuration (Now handled by serverless function)
-    // const GEMINI_API_KEY = "AIzaSyBwJ4RetyK7zFtU6ZiXYtVL8OuQaNMFgns"; // REMOVED
     // const MODEL_ID = "gemini-2.0-flash-exp-image-generation"; // REMOVED
     // const API_URL = `...`; // REMOVED
     const SERVERLESS_API_URL = '/api/generate'; // Target our Vercel function
